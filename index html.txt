@@ -1,0 +1,2020 @@
+<SKIPPED_HTML_EDIT_MODE></SKIPPED_HTML_EDIT_MODE>
+`lico_market_express.html`
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lico Market Express - Catálogo Completo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #4A00B0;
+            --secondary-color: #007BFF;
+            --accent-color: #8A2BE2;
+            --text-color: #333;
+            --light-text-color: #f8f9fa;
+            --bg-light: #f0f2f5;
+            --bg-dark: #2c3e50;
+            --card-bg: #ffffff;
+            --border-radius: 8px;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-light);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(90deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: var(--light-text-color);
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            font-size: 2.8rem;
+            letter-spacing: 1.5px;
+        }
+
+        .search-bar {
+            margin-top: 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .search-bar input[type="text"] {
+            width: 60%;
+            max-width: 500px;
+            padding: 0.8rem 1.2rem;
+            border: none;
+            border-radius: var(--border-radius);
+            font-size: 1rem;
+            box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .search-bar input[type="text"]:focus {
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.3);
+        }
+
+        main {
+            padding: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            background-color: var(--card-bg);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+        }
+
+        .category-section {
+            margin-bottom: 3rem;
+            border-bottom: 2px solid var(--bg-light);
+            padding-bottom: 2rem;
+        }
+
+        .category-section:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .category-section h2 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--primary-color);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            border-left: 5px solid var(--secondary-color);
+            padding-left: 1rem;
+            background-color: #e9ecef;
+            padding: 1rem;
+            border-radius: var(--border-radius);
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .product-card {
+            background-color: var(--card-bg);
+            border: 1px solid #e0e0e0;
+            border-radius: var(--border-radius);
+            padding: 1.5rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            text-align: center;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        .product-card h3 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--secondary-color);
+            font-size: 1.2rem;
+            margin-top: 0;
+            margin-bottom: 0.8rem;
+            min-height: 3em;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .price {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: var(--accent-color);
+            margin-top: auto;
+            margin-bottom: 0;
+            padding: 0.3rem 0.5rem;
+            border-radius: var(--border-radius);
+            text-align: center;
+        }
+
+        .whatsapp-button {
+            display: block;
+            width: fit-content;
+            margin: 2rem auto;
+            padding: 1rem 2rem;
+            background-color: #25D366;
+            color: var(--light-text-color);
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .whatsapp-button:hover {
+            background-color: #1DA851;
+            transform: translateY(-3px);
+        }
+
+        .whatsapp-button img {
+            width: 24px;
+            height: 24px;
+        }
+
+        footer {
+            background-color: var(--bg-dark);
+            color: var(--light-text-color);
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 3rem;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .search-bar input[type="text"] {
+                width: 80%;
+            }
+
+            main {
+                padding: 1rem;
+                margin: 1rem auto;
+            }
+
+            .category-section h2 {
+                font-size: 1.6rem;
+            }
+
+            .product-grid {
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+                gap: 1rem;
+            }
+
+            .product-card {
+                padding: 1rem;
+            }
+
+            .product-card h3 {
+                font-size: 1rem;
+            }
+
+            .whatsapp-button {
+                padding: 0.8rem 1.5rem;
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            .search-bar input[type="text"] {
+                width: 90%;
+            }
+
+            main {
+                padding: 0.8rem;
+            }
+
+            .category-section h2 {
+                font-size: 1.4rem;
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Lico Market Express</h1>
+        <div class="search-bar">
+            <input type="text" id="productSearch" onkeyup="filterProducts()" placeholder="Buscar productos...">
+        </div>
+    </header>
+
+    <main id="productCatalog">
+        <!-- Categoría: Otros Productos -->
+        <section class="category-section" id="category-none">
+            <h2>Otros Productos</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <h3>7UP</h3>
+                    <div class="price">₡2,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BOLSA P/SANW</h3>
+                    <div class="price">₡400.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MILKYWAY SINGLES 52.2G</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MILORY KOLA</h3>
+                    <div class="price">₡600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MIRANDA PIÑA</h3>
+                    <div class="price">₡600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>EVERVESS GIMGER 600ML</h3>
+                    <div class="price">₡850.00</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categoría: ALIMENTOS JACKS -->
+        <section class="category-section" id="category-alimentos-jacks">
+            <h2>ALIMENTOS JACKS</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <h3>CHI CHARITO BBQ 75G</h3>
+                    <div class="price">₡1,700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CHI CHARITO LIMON FAM 75G</h3>
+                    <div class="price">₡1,700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CHI CHARRITOS 15G</h3>
+                    <div class="price">₡350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CHI CHARRITOS LIMON MED 35G</h3>
+                    <div class="price">₡900.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MEJITO FAM 175G</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MEJITO FIESTA 300G</h3>
+                    <div class="price">₡1,800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MENEITO QUESO FAM 115G</h3>
+                    <div class="price">₡1,300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MENEITO QUESO MED 56G</h3>
+                    <div class="price">₡700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MENEITOS 20G</h3>
+                    <div class="price">₡250.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PACK DE TRES</h3>
+                    <div class="price">₡2,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PICARITA FAM 150G</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PICARITA JALAPENA MED 75G</h3>
+                    <div class="price">₡700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PICARITA MED 75G</h3>
+                    <div class="price">₡700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PICARITAS 27G</h3>
+                    <div class="price">₡250.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PICARITAS JALAPENAS FAM 150G</h3>
+                    <div class="price">₡1,200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PICARONA CON QUESO FAM 150G</h3>
+                    <div class="price">₡1,200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PICARONA QUESO MED 75G</h3>
+                    <div class="price">₡700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PICARONA QUESO NACHO 25G</h3>
+                    <div class="price">₡250.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PICARONA QUESO NACHO PICANTE 25G</h3>
+                    <div class="price">₡250.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PICARONAS CHILE FAM 150G</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PICARONAS QUESO MED 75G</h3>
+                    <div class="price">₡700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SNACK MIX FAM 110G</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>YUQUITAS NATILLA CEBOLLA 120G</h3>
+                    <div class="price">₡1,300.00</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categoría: BEBIDAS ENERGY -->
+        <section class="category-section" id="category-bebidas-energy">
+            <h2>BEBIDAS ENERGY</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <h3>JET 350ML</h3>
+                    <div class="price">₡750.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MAX ENERGY 350ML</h3>
+                    <div class="price">₡1,450.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MAXXX ENERGY BERRIES LT 350ML</h3>
+                    <div class="price">₡1,300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MAXXX ENERGY GUARANA LT 350ML</h3>
+                    <div class="price">₡1,300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>RED BULL</h3>
+                    <div class="price">₡1,300.00</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categoría: BEBIDAS REHIDRATANTES -->
+        <section class="category-section" id="category-bebidas-rehidratantes">
+            <h2>BEBIDAS REHIDRATANTES</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <h3>GATORADE BERRY BLUE 600ML</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>GATORADE FRUIT PUNCH 600ML</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>GATORADE LIMA LIMON 600ML</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categoría: CERVEZA -->
+        <section class="category-section" id="category-cerveza">
+            <h2>CERVEZA</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <h3>ADAN Y EVA DURZNO 355ML</h3>
+                    <div class="price">₡1,400.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ADAN Y EVA LT FRUTOS ROJOS</h3>
+                    <div class="price">₡1,400.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ADAN Y EVA PIÑA LT</h3>
+                    <div class="price">₡1,400.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BAMBOO RON& COLA 1.5L</h3>
+                    <div class="price">₡4,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BAVARIA LIGHT VD 355ML</h3>
+                    <div class="price">₡1,300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BAVARIA MASTERS VD 355ML</h3>
+                    <div class="price">₡1,300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BOHEMIA LT 710ML</h3>
+                    <div class="price">₡1,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CARTA BLANCA 355ML</h3>
+                    <div class="price">₡800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CORONA REVENTA 355ML</h3>
+                    <div class="price">₡1,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CORTEZ RON Y COLA 355ML</h3>
+                    <div class="price">₡700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Coronas Extra</h3>
+                    <div class="price">₡1,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>FOUR LOKO BLUE 473ML</h3>
+                    <div class="price">₡2,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>HEINEKEN GREEN 0.0 VD 330ML</h3>
+                    <div class="price">₡1,400.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>HEINEKEN REG 330ML</h3>
+                    <div class="price">₡1,400.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>IMPERIAL MICHI MANGO</h3>
+                    <div class="price">₡1,150.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>IMPERIAL 1 L VR</h3>
+                    <div class="price">₡1,800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>IMPERIAL 710ML</h3>
+                    <div class="price">₡1,600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>IMPERIAL LIGHT 1 L VR</h3>
+                    <div class="price">₡1,800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>IMPERIAL LIGHT 710ML</h3>
+                    <div class="price">₡1,600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>IMPERIAL LIGHT LT 350ML</h3>
+                    <div class="price">₡1,050.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>IMPERIAL LIGHT LT 473ML</h3>
+                    <div class="price">₡1,350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>IMPERIAL LT 473ML</h3>
+                    <div class="price">₡1,350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>IMPERIAL MICHE LIMON</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>IMPERIAL SILVER 1 L VR</h3>
+                    <div class="price">₡1,800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>IMPERIAL SILVER LT 350ML</h3>
+                    <div class="price">₡1,050.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>IMPERIAL SILVER LT 473ML</h3>
+                    <div class="price">₡1,350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MILORY KOLITA 250ML</h3>
+                    <div class="price">₡350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MODELO ESPECIAL 355ML</h3>
+                    <div class="price">₡1,200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MOLLER LAGER 330ML</h3>
+                    <div class="price">₡800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PILSEN 1L VR</h3>
+                    <div class="price">₡1,800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PILSEN 6.0 1L</h3>
+                    <div class="price">₡1,800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PILSEN 710ML</h3>
+                    <div class="price">₡1,650.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PILSEN LT 350ML</h3>
+                    <div class="price">₡1,050.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ROCK LIMON LT 350ML</h3>
+                    <div class="price">₡1,150.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ROCK TORONJA CHERRY 350ML</h3>
+                    <div class="price">₡1,150.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SMIRNOFF GUARANA VIDRIO 355ML</h3>
+                    <div class="price">₡1,450.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SOL</h3>
+                    <div class="price">₡1,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>STELLA ARTOIS</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TONA NICARAGUA LT</h3>
+                    <div class="price">₡900.00</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categoría: CIGARROS -->
+        <section class="category-section" id="category-cigarros">
+            <h2>CIGARROS</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <h3>CIGARROS ECONOMICOS 20U</h3>
+                    <div class="price">₡1,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>INDIGO CHANGE DOUBLE 20U</h3>
+                    <div class="price">₡1,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>KENTUCKY SELECT 20U</h3>
+                    <div class="price">₡1,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PALL MALL ALASKA 20U</h3>
+                    <div class="price">₡2,800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PALL MALL CALIFORNIA NIGHTS</h3>
+                    <div class="price">₡2,700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PALL MALL DURO ROJO 20U</h3>
+                    <div class="price">₡2,400.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PALL MALL IBIZA 20U</h3>
+                    <div class="price">₡3,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PALL MALL VEGAS 20U</h3>
+                    <div class="price">₡3,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SILVER ELEPHANT 20U</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categoría: CONFITERIA -->
+        <section class="category-section" id="category-confiteria">
+            <h2>CONFITERIA</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <h3>HALLLS SPERMINT</h3>
+                    <div class="price">₡350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>HALLLS CHERRY</h3>
+                    <div class="price">₡350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>HALLLS FRUIT</h3>
+                    <div class="price">₡350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>HALLLS LIMON MIEL</h3>
+                    <div class="price">₡350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>HALLLS MENTHO</h3>
+                    <div class="price">₡350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TRIDENT COOL BUBBLE</h3>
+                    <div class="price">₡1,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TRIDENT FRESA PEQ</h3>
+                    <div class="price">₡150.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TRIDENT FRESH HERBAL</h3>
+                    <div class="price">₡1,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TRIDENT FRESHMINT</h3>
+                    <div class="price">₡1,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TRIDENT MENTA PEQ</h3>
+                    <div class="price">₡150.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TRIDENT SANDIA</h3>
+                    <div class="price">₡1,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TRIDENT TAB. FRESA</h3>
+                    <div class="price">₡400.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TRIDENT TAB. MENTA</h3>
+                    <div class="price">₡400.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TRIDENT TAB. SANDIA</h3>
+                    <div class="price">₡400.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TRIDENT TAB. YERBABUENA</h3>
+                    <div class="price">₡400.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TRIDENT YERBABUENA</h3>
+                    <div class="price">₡1,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TRIDENT YERBABUENA PEQ</h3>
+                    <div class="price">₡150.00</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categoría: DIST HIGUITO MENA -->
+        <section class="category-section" id="category-dist-higuito-mena">
+            <h2>DIST HIGUITO MENA</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <h3>FIJADOR GEL BLAS</h3>
+                    <div class="price">₡1,250.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ATUN SARD.AZUL TROCITOS</h3>
+                    <div class="price">₡2,800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ATUN SARD.VEGETALES</h3>
+                    <div class="price">₡2,750.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ATUN SPLASH AZUL TROCITOS</h3>
+                    <div class="price">₡2,400.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BOLSA BASURA GRANDE</h3>
+                    <div class="price">₡600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BOLSA BASURA JARDIN</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BOLSA BASURA MEDIANA</h3>
+                    <div class="price">₡400.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BOLSA BASURA PEQUENA</h3>
+                    <div class="price">₡500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CAFE REY ROJO 240G</h3>
+                    <div class="price">₡2,150.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CAFE REY ROJO 125G</h3>
+                    <div class="price">₡1,200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CAFE SASO</h3>
+                    <div class="price">₡2,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CAFE VOLIO 250G</h3>
+                    <div class="price">₡3,050.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CHIKY FRESA</h3>
+                    <div class="price">₡250.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CLUB EXTRA</h3>
+                    <div class="price">₡200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CUCHARA FESTIVAL GR.</h3>
+                    <div class="price">₡250.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>FIJADOR GEL EGO POWER SACHET6</h3>
+                    <div class="price">₡125.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>FRIJOLES TONOS</h3>
+                    <div class="price">₡750.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>GELATINA ROYAL UVA</h3>
+                    <div class="price">₡1,200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>GELATINA ROYAL FRESA</h3>
+                    <div class="price">₡1,200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>GELATINA ROYAL LIMON</h3>
+                    <div class="price">₡1,200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>GOMA MATRIX MAG.TIRA</h3>
+                    <div class="price">₡1,200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>HP FLEN</h3>
+                    <div class="price">₡500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>JABON PROTEX FRESH</h3>
+                    <div class="price">₡1,700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>JABON PROTEX LIMP PROFUNDA</h3>
+                    <div class="price">₡1,700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>JET 600ML</h3>
+                    <div class="price">₡900.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>JUGAZZO LATA MANZA</h3>
+                    <div class="price">₡500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>LECHE DESCREMADA</h3>
+                    <div class="price">₡1,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>LECHE SEMIDESCREMADA</h3>
+                    <div class="price">₡1,300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MAIZ ACT CARAMELO</h3>
+                    <div class="price">₡1,800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MAIZ MANTEQUILLAS</h3>
+                    <div class="price">₡850.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MAIZ QUESO CHEDDAR</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MANTECA CLOVER</h3>
+                    <div class="price">₡450.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>NAVAJILLA ASTRA</h3>
+                    <div class="price">₡700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PLATO FESTIVAL 6</h3>
+                    <div class="price">₡450.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PLATO FESTIVAL 7</h3>
+                    <div class="price">₡550.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PLATO FESTIVAL 8</h3>
+                    <div class="price">₡500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PLATO FESTIVAL 9</h3>
+                    <div class="price">₡650.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PLATO FESTIVAL BOWL</h3>
+                    <div class="price">₡600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PREC,ESP PRESERV,DUREX CLIMA MUTUO</h3>
+                    <div class="price">₡3,600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PREC. ESP. PRESERV DUREX EXTRA SEGURO</h3>
+                    <div class="price">₡2,600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PREC. ESP. PRESERV DUREX INVISIBLE</h3>
+                    <div class="price">₡4,300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PREC. ESP. PRESERV DUREX MAXIMO PLACER</h3>
+                    <div class="price">₡2,450.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PREC. ESP. PRESERV DUREX PLACER PROLONGADO</h3>
+                    <div class="price">₡2,600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PREC. ESP. PRESERV DUREX SORPRESAS Y PLACER</h3>
+                    <div class="price">₡2,450.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PREC.ESP T.KOTEX ESENCIAL</h3>
+                    <div class="price">₡600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SAL EL ADA</h3>
+                    <div class="price">₡225.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SERVILLATA CUADRADA LINK</h3>
+                    <div class="price">₡950.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SERVILLETA GARDENIA</h3>
+                    <div class="price">₡325.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TENEDOR FIESTA</h3>
+                    <div class="price">₡250.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>VASO FIESTA 5</h3>
+                    <div class="price">₡300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>VASO FIESTA 7</h3>
+                    <div class="price">₡350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>VASO FIESTA 9</h3>
+                    <div class="price">₡375.00</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categoría: FRESCOS -->
+        <section class="category-section" id="category-frescos">
+            <h2>FRESCOS</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <h3>7UP 250ML</h3>
+                    <div class="price">₡350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>7UP LIMA LIMON 600ML</h3>
+                    <div class="price">₡950.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>COCA COLA 600ML</h3>
+                    <div class="price">₡950.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>COCA COLA SIN AZUCAR 355ML</h3>
+                    <div class="price">₡550.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>DEL VALLE NARANJA 200ML</h3>
+                    <div class="price">₡350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>FANTA NARANJA 237ML</h3>
+                    <div class="price">₡550.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>FRESCA 237ML</h3>
+                    <div class="price">₡550.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>GATORADE</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>KERNS FRUTAS TROPICALES 330ML</h3>
+                    <div class="price">₡600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>KERNS MANZANA 330ML</h3>
+                    <div class="price">₡600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>KERNS MELOCOTON 330ML</h3>
+                    <div class="price">₡600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>KERNS PERA 330ML</h3>
+                    <div class="price">₡600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>KERNS TE ARANDANO 3L</h3>
+                    <div class="price">₡1,400.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>KERNS TE MELOCOTON 3L</h3>
+                    <div class="price">₡1,400.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MILORY KOLITA 2.5L</h3>
+                    <div class="price">₡1,700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MILORY KOLITA 3L</h3>
+                    <div class="price">₡2,200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MILORY KOLITA 600ML</h3>
+                    <div class="price">₡850.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MIRINDA PÑA 3L</h3>
+                    <div class="price">₡2,200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MUG ZARZA 355ML</h3>
+                    <div class="price">₡600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MUG ZARZA 3LIT</h3>
+                    <div class="price">₡2,200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>MUG ZARZA 600ML</h3>
+                    <div class="price">₡950.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PEPSI REGULAR 355ML</h3>
+                    <div class="price">₡600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PEPSI REGULAR 600ML</h3>
+                    <div class="price">₡850.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PEPSI ZERO 600ML</h3>
+                    <div class="price">₡800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SPRITE 237ML</h3>
+                    <div class="price">₡550.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TROPICAL ARANDANO 250ML</h3>
+                    <div class="price">₡500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TROPICAL ARANDANO 3L</h3>
+                    <div class="price">₡1,900.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TROPICAL ARANDANO CERO 500ML</h3>
+                    <div class="price">₡750.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TROPICAL FRUTAS 350ML</h3>
+                    <div class="price">₡650.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TROPICAL FRUTAS MIXTAS</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TROPICAL LIMON 3L</h3>
+                    <div class="price">₡1,900.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TROPICAL MANZANA 350ML</h3>
+                    <div class="price">₡650.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TROPICAL MANZANA 3L</h3>
+                    <div class="price">₡1,900.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TROPICAL PLAY ARANDANO 200ML</h3>
+                    <div class="price">₡350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TROPICAL PLAY MELOCOTON 200ML</h3>
+                    <div class="price">₡350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TROPICAL TE BLANCO ARANDALO</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TROPICAL TE BLANCO ARANDANO 500ML</h3>
+                    <div class="price">₡750.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TROPICAL TE FRIO LIMON 500ML</h3>
+                    <div class="price">₡750.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TROPICAL TE LIMON 350ML</h3>
+                    <div class="price">₡650.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TROPICAL TE MELOCOTON 2.5LIT</h3>
+                    <div class="price">₡1,650.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TROPICAL TE MELOCOTON 500ML</h3>
+                    <div class="price">₡750.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TROPICAL TE NEGRO LIMON</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TROPICAL TE NEGRO MELOCOTON</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>VITALOE</h3>
+                    <div class="price">₡1,200.00</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categoría: LICOR LATA -->
+        <section class="category-section" id="category-licor-lata">
+            <h2>LICOR LATA</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <h3>BAMBOO FRUTOS MIXTOS LT 473ML</h3>
+                    <div class="price">₡1,800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BAMBOO MOJITO LT 350ML</h3>
+                    <div class="price">₡1,200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BAMBOO MOJITO LT 473ML</h3>
+                    <div class="price">₡1,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BAMBOO SANDIA LT 473ML</h3>
+                    <div class="price">₡1,800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Cuba Libre</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>FOUR LOKO GOLD 473ML</h3>
+                    <div class="price">₡2,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>FOUR LOKO PONCHE DE FRUTAS 473ML</h3>
+                    <div class="price">₡2,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>FOUR LOKO SANDIA 473ML</h3>
+                    <div class="price">₡2,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Guarana</h3>
+                    <div class="price">₡1,400.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SMIRNOFF GREEN APPLE LT 350ML</h3>
+                    <div class="price">₡1,450.00</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categoría: LICORES -->
+        <section class="category-section" id="category-licores">
+            <h2>LICORES</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <h3>Titos Handmade Vodka lt</h3>
+                    <div class="price">₡17,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>43 Original</h3>
+                    <div class="price">₡12,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Aguardiente Antioqueño azul</h3>
+                    <div class="price">₡13,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BAMBO GUARO</h3>
+                    <div class="price">₡6,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BAMBOO MOJITO 1.5LIT</h3>
+                    <div class="price">₡4,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Bacardi Carta Blanca</h3>
+                    <div class="price">₡9,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Baileys</h3>
+                    <div class="price">₡18,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Black and White</h3>
+                    <div class="price">₡13,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Brandy Napoleón</h3>
+                    <div class="price">₡8,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Buchanans Deluxe 12</h3>
+                    <div class="price">₡27,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CACIQUE GUARO 1L</h3>
+                    <div class="price">₡5,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CACIQUE LIGA'O SANDIA 1LIT</h3>
+                    <div class="price">₡5,800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CACIQUE PACHA 365ML</h3>
+                    <div class="price">₡2,300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Centenario No. 4</h3>
+                    <div class="price">₡9,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Dewars</h3>
+                    <div class="price">₡16,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>GUARO EL AÑEJO PACHA 335ML</h3>
+                    <div class="price">₡1,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Jagermeilter selec 56</h3>
+                    <div class="price">₡18,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Jim Beam Bourbon</h3>
+                    <div class="price">₡16,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Jinebra Beffeter</h3>
+                    <div class="price">₡15,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Jinebra Bombay</h3>
+                    <div class="price">₡18,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Jinebra Gordons</h3>
+                    <div class="price">₡15,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Johnnie Double Black</h3>
+                    <div class="price">₡40,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Johnnie Red Label lt</h3>
+                    <div class="price">₡17,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Johnnie white Walker</h3>
+                    <div class="price">₡35,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Jonnie Black Label</h3>
+                    <div class="price">₡35,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Joyitas</h3>
+                    <div class="price">₡2,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>LITRO DE BAMBOO Y MEJITO15OG</h3>
+                    <div class="price">₡7,200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Malibu</h3>
+                    <div class="price">₡14,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Old Parr</h3>
+                    <div class="price">₡30,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PACHA BACARDI OSCURO</h3>
+                    <div class="price">₡2,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PACHA BACARDI CLARO</h3>
+                    <div class="price">₡2,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PACHA CORTEZ RON DE PANAMA</h3>
+                    <div class="price">₡2,300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PACHA JB</h3>
+                    <div class="price">₡3,800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PACHA RED LABEL</h3>
+                    <div class="price">₡4,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PACHA ROYAL CIRCLE WHISKY 200ML</h3>
+                    <div class="price">₡1,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Ron Centenario 9 años</h3>
+                    <div class="price">₡14,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Ron Centenario N°5</h3>
+                    <div class="price">₡10,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SANGRIA PEÑASOL 1.5L</h3>
+                    <div class="price">₡6,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SMIRNOFF + BLACK & WHITE</h3>
+                    <div class="price">₡22,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Stolichnaya Razberi</h3>
+                    <div class="price">₡9,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Stolichnaya Strasberi</h3>
+                    <div class="price">₡7,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Tanqueray</h3>
+                    <div class="price">₡20,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Tequila Cuervo claro</h3>
+                    <div class="price">₡16,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Tequila Cuervo osc</h3>
+                    <div class="price">₡15,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Tequila Gold Los Corrales</h3>
+                    <div class="price">₡8,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Tequila Julio blanco</h3>
+                    <div class="price">₡40,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Tequila Julio rep</h3>
+                    <div class="price">₡50,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>VINO 3 MEDALLAS BLANCO</h3>
+                    <div class="price">₡3,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Vodka Absolut</h3>
+                    <div class="price">₡15,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Vodka Absolut gr</h3>
+                    <div class="price">₡20,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Vodka Grey Goose</h3>
+                    <div class="price">₡28,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Vodka Smirnoff</h3>
+                    <div class="price">₡8,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Whiskey Jameson</h3>
+                    <div class="price">₡20,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Whisky Chivas 12</h3>
+                    <div class="price">₡22,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>Whisky Glenfiddich 12</h3>
+                    <div class="price">₡36,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>tequila Julio 70.</h3>
+                    <div class="price">₡65,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>whiskey Jack Jennessee Apple</h3>
+                    <div class="price">₡22,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>whiskey Jack Jennessee Fire</h3>
+                    <div class="price">₡22,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>whiskey Jack Jennessee Honey</h3>
+                    <div class="price">₡22,500.00</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categoría: LUCEMA -->
+        <section class="category-section" id="category-lucema">
+            <h2>LUCEMA</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <h3>CHILERO PICANTE MEX ALFARO 150G</h3>
+                    <div class="price">₡900.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CHILERO PICANTES MEX RICHLY 150G</h3>
+                    <div class="price">₡1,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CHIS WIS CHILOSO PICANTE EXTREMO 60G</h3>
+                    <div class="price">₡600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CLORO CLOROX 200ML</h3>
+                    <div class="price">₡250.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CLORO CLOROX 450ML</h3>
+                    <div class="price">₡450.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CLORO CLOROX 900ML</h3>
+                    <div class="price">₡700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>M&MD; PAQ UNIDADES 1U</h3>
+                    <div class="price">₡200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>M&MS; CHOCOLATE 1.69OZ</h3>
+                    <div class="price">₡850.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>M&MS; MANI 1.74OZ</h3>
+                    <div class="price">₡850.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PA PICAR CHALUPA 170G</h3>
+                    <div class="price">₡1,250.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PA PICAR NACHOS 250G</h3>
+                    <div class="price">₡1,300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PA PICAR TORTILLAS GRANDES 250G</h3>
+                    <div class="price">₡1,250.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PA PICAR TORTILLAS PEQUEÑAS 250G</h3>
+                    <div class="price">₡1,200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PAPICAR TORTILLAS TOC AHUMADA JALAP 250G</h3>
+                    <div class="price">₡1,150.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PAPIFRESS PAPAS TOSTADAS 120G</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PEDIGREE ADULTO CORDERO 100G</h3>
+                    <div class="price">₡700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PEDIGREE ADULTO POLLO 100G</h3>
+                    <div class="price">₡700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PEDIGREE ADULTO RES 100G</h3>
+                    <div class="price">₡700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PEDIGREE CACHORRO POLLO 100G</h3>
+                    <div class="price">₡700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PEDIGREE CACHORRO RES 100G</h3>
+                    <div class="price">₡700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PEDIGREE RAZA PEQUEÑA CORDERO 100G</h3>
+                    <div class="price">₡700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PEDIGREE RAZA PEQUEÑAS POLLO 100G</h3>
+                    <div class="price">₡700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PEDIGREE RAZA PEQUEÑAS RES 100G</h3>
+                    <div class="price">₡700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>POETT DESINF BEBE 800ML</h3>
+                    <div class="price">₡850.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>POETT FRESC TROPICAL 800ML</h3>
+                    <div class="price">₡750.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO ALMENDRA CHOC OSCURO 70G</h3>
+                    <div class="price">₡2,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO ALMENDRA HORNEADA 70G</h3>
+                    <div class="price">₡2,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO ALMENDRAS CHOC CLARO 70G</h3>
+                    <div class="price">₡2,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO CHIS WIS 69G</h3>
+                    <div class="price">₡650.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO CHIS WIS CHILOSO SUAVE 60G</h3>
+                    <div class="price">₡600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO DUTCH CRUNCH BBQ 90G</h3>
+                    <div class="price">₡950.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO MANI 3PAQ 240G</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO MANI BBQ 70G</h3>
+                    <div class="price">₡700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO MANI CASCARA 150G</h3>
+                    <div class="price">₡950.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO MANI CHOCOLATE 70G</h3>
+                    <div class="price">₡1,300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO MANI CON ARANDANOS CHOC 70G</h3>
+                    <div class="price">₡1,900.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO MANI CON CHILE 80G</h3>
+                    <div class="price">₡650.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO MANI CON PASAS</h3>
+                    <div class="price">₡650.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO MANI CON PASAS CHOCOLATE 70G</h3>
+                    <div class="price">₡1,350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO MANI GARAPINADO</h3>
+                    <div class="price">₡650.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO MANI GARAPIÑADO CON AJONJOLI</h3>
+                    <div class="price">₡650.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO MANI HORNEADO 80G</h3>
+                    <div class="price">₡600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO MANI JAPONES 80G</h3>
+                    <div class="price">₡600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO MANI JAPONES JALAPEÑO PIC 80G</h3>
+                    <div class="price">₡650.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO MANI JAPONES LIMON 80G</h3>
+                    <div class="price">₡750.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO MANI LIMON Y SAL 80G</h3>
+                    <div class="price">₡650.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO MANI MIEL DE ABEJA 70G</h3>
+                    <div class="price">₡700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO NACHOS DE MAIZ SALSA LIZANO 200G</h3>
+                    <div class="price">₡1,300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO NUTRI MIX 70G</h3>
+                    <div class="price">₡1,350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO PLATANITOS LIMON Y SAL 70.9G</h3>
+                    <div class="price">₡750.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO PLATANITOS MIEL DE ABEJA 65G</h3>
+                    <div class="price">₡800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO PLATANITOS SALADOS 70.9G</h3>
+                    <div class="price">₡750.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO SEMILLA DE MARAÑON 80G</h3>
+                    <div class="price">₡2,200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO SEMILLA MIXTA 70G</h3>
+                    <div class="price">₡1,350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO SEMILLA PISTACHO 70G</h3>
+                    <div class="price">₡2,600.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO SEMILLAS MIXTAS 80G</h3>
+                    <div class="price">₡1,250.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO TOREADITOS LIMON FUEGO 90G</h3>
+                    <div class="price">₡750.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO TOREADO BBQ 90G</h3>
+                    <div class="price">₡750.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO TOREADO LIMON EXPLOSIVO 90G</h3>
+                    <div class="price">₡750.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO TOREADO LIMON Y SAL 90G</h3>
+                    <div class="price">₡750.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO TOREADO NACHO CHILLI 90G</h3>
+                    <div class="price">₡750.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO TORTILLA SALSA LIZANO 200G</h3>
+                    <div class="price">₡1,300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO YUQUITAS CREMA CEBOLLAS 42.5G</h3>
+                    <div class="price">₡500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO YUQUITAS RANCHERAS 42.5G</h3>
+                    <div class="price">₡500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRO YUQUITAS SALADAS 42.5G</h3>
+                    <div class="price">₡500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>RICHLY CHILE JALAPEÑO ROD 160G</h3>
+                    <div class="price">₡650.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>RICHLY CHILE JALAPEÑOS 160G</h3>
+                    <div class="price">₡650.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>RICHLY CHILES JALAPEÑO 160G</h3>
+                    <div class="price">₡650.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>RICHLY GARBANZOS 220G</h3>
+                    <div class="price">₡650.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>RICHLY GARBANZOS 410G</h3>
+                    <div class="price">₡950.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>RICHLY GARBANZOS 576G</h3>
+                    <div class="price">₡1,200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>RICHLY GUISANTES 173G</h3>
+                    <div class="price">₡450.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>RICHLY GUISANTES 220G</h3>
+                    <div class="price">₡700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>RICHLY GUISANTES 576G</h3>
+                    <div class="price">₡1,200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>RICHLY HONGOS 184G</h3>
+                    <div class="price">₡750.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>RICHLY HONGOS REB 284G</h3>
+                    <div class="price">₡1,050.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>RICHLY HONGOS REB 425G</h3>
+                    <div class="price">₡1,300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>RICHLY MAIZ DULCE 240G</h3>
+                    <div class="price">₡850.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>RICHLY MAIZ DULCE 432G</h3>
+                    <div class="price">₡1,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>RICHLY PETIT POIS 220G</h3>
+                    <div class="price">₡700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>RICHLY VEGETALES MIXTOS 220G</h3>
+                    <div class="price">₡850.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>RICHLY VEGETALES MIXTOS 410G</h3>
+                    <div class="price">₡1,350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>S&F; TOALLAS HUMEDAS 70U</h3>
+                    <div class="price">₡900.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SANI PINE 450ML</h3>
+                    <div class="price">₡950.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SANI PINE 950ML</h3>
+                    <div class="price">₡1,800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SANIPINE 236ML</h3>
+                    <div class="price">₡550.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SEÑOR CAFE CREMA 180G</h3>
+                    <div class="price">₡1,150.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SEÑOR CAFE CREMA 370G</h3>
+                    <div class="price">₡2,300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SEÑOR CAFE CREMA LIGHT 180G</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SEÑOR CAFE CREMA LIGHT 370G</h3>
+                    <div class="price">₡2,150.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SEÑOR CAFE FILTROS CAFE 50U</h3>
+                    <div class="price">₡500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SKITTLES ORIGINAL 2.17OZ</h3>
+                    <div class="price">₡950.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>SNICKERS ORIGINAL 1.86OZ</h3>
+                    <div class="price">₡850.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TWIX CARAMELO 50.7G</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>WHISKAS ATUN Y SARDINA GATO 85G</h3>
+                    <div class="price">₡800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>WHISKAS PAVO Y POLLO GATO 85G</h3>
+                    <div class="price">₡800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>WHISKAS POLLO GATO 85G</h3>
+                    <div class="price">₡800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>WHISKAS RES GATO 85G</h3>
+                    <div class="price">₡800.00</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categoría: PASTILLAS -->
+        <section class="category-section" id="category-pastillas">
+            <h2>PASTILLAS</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <h3>ACETAMINOFEN</h3>
+                    <div class="price">₡100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ALEVE EXTRA STRENGTH</h3>
+                    <div class="price">₡300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ALEVE LIQUI-GELS</h3>
+                    <div class="price">₡400.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ALKA SELTZER-FAST RELIEF</h3>
+                    <div class="price">₡250.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ALKA-AD</h3>
+                    <div class="price">₡300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ALKA-GASTRIC</h3>
+                    <div class="price">₡250.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ALKA-SELTZER BOOST</h3>
+                    <div class="price">₡300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ANDREWS LIMON</h3>
+                    <div class="price">₡250.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ANDREWS ORIGINAL</h3>
+                    <div class="price">₡250.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ANTIFLUES-DES</h3>
+                    <div class="price">₡500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ASPIRINA FORTE</h3>
+                    <div class="price">₡200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>DORIVAL ALIVIO MESTTRUAL</h3>
+                    <div class="price">₡350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>GEX ANTIGRIPAL DIA</h3>
+                    <div class="price">₡350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>GEX ANTIGRIPAL NOCHE</h3>
+                    <div class="price">₡350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PANADOL EXTRA FUERTE</h3>
+                    <div class="price">₡200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PANADOL GRIPE</h3>
+                    <div class="price">₡250.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PANADOL NIÑOS</h3>
+                    <div class="price">₡150.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PANADOL SIMUS</h3>
+                    <div class="price">₡250.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PANADOL ULTRA</h3>
+                    <div class="price">₡200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>PRONOL</h3>
+                    <div class="price">₡200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TABCIN EXTRA FUERTE DIA</h3>
+                    <div class="price">₡300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TABCIN EXTRA FUERTE NOCHE</h3>
+                    <div class="price">₡300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TABCIN GRIPE TOS</h3>
+                    <div class="price">₡300.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TABCIN INPROVED FORMULA ADULTS</h3>
+                    <div class="price">₡250.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>TIAMINA CAFEINA</h3>
+                    <div class="price">₡200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>VIRO-GRIPE NOCHE</h3>
+                    <div class="price">₡500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>VIRO-GRIPE DIA</h3>
+                    <div class="price">₡500.00</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categoría: Tosty -->
+        <section class="category-section" id="category-tosty">
+            <h2>Tosty</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <h3>ALMENDRAS CARAMELIZADAS RUMBA 50G</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ARROZ LUSIANA 80% 1.7KG</h3>
+                    <div class="price">₡1,900.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ARROZ LUSIANA 80% 900G</h3>
+                    <div class="price">₡1,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ARROZ LUSIANA 99% 1.7KG</h3>
+                    <div class="price">₡2,700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>ARROZ LUSIANA 99% 900G</h3>
+                    <div class="price">₡1,400.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BIZCOCHOS 100G</h3>
+                    <div class="price">₡1,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BIZCOCHOS 45G</h3>
+                    <div class="price">₡500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BOLITA DE QUESO 16G</h3>
+                    <div class="price">₡125.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BOLITAS DE QUESO 100G</h3>
+                    <div class="price">₡1,400.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BOLITAS DE QUESO 32G</h3>
+                    <div class="price">₡350.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BOLITAS DE QUESO 50G</h3>
+                    <div class="price">₡800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BRAVOS CHILE JALAPEÑO 25G</h3>
+                    <div class="price">₡175.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BRAVOS JALAPEÑO 150G</h3>
+                    <div class="price">₡1,000.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>BRAVOS PIZZA 25G</h3>
+                    <div class="price">₡175.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CHICHARRRICOS LIIMON 80G</h3>
+                    <div class="price">₡1,700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CHICHARRRICOS RUMBA PICANTE 80G</h3>
+                    <div class="price">₡1,700.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>CHIRULITOS FAM 250G</h3>
+                    <div class="price">₡1,800.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>FRIJOLES LUSIANA NEGRO 800G</h3>
+                    <div class="price">₡2,200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>FRIJOLES LUSIANA ROJO 800G</h3>
+                    <div class="price">₡2,500.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>FRIJOLES MOLIDOS PICANTES NEGROS 350G</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>FRIJOLES MOLIDOS ST ROJOS 350G</h3>
+                    <div class="price">₡1,100.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>FRIJOLES NEGROS ENTEROS LUSIANA 420G</h3>
+                    <div class="price">₡1,200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3>FRIJOLES ROJOS ENTEROS LUSIANA 420G</h3>
+                    <div class="price">₡1,200.00</div>
+                </div>
+                <div class="product-card">
+                    <h3
